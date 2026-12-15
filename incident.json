@@ -1,10 +1,10 @@
 {
-  "active": false,
+  "active": true,
   "severity": "info",
-  "title": "",
-  "message": "",
-  "link": "/status.html",
+  "title": "N3XI0M archive notice",
+  "message": "N3XI0M is being archived",
+  "link": "/",
   "starts_at": null,
   "expires_at": null,
-  "updated_at": "2026-09-15T12:30:00Z"
+  "updated_at": "2026-12-15T21:19:35Z"
 }
